@@ -1,1 +1,1 @@
-Welcome to the avanza wiki!
+Documentation at [https://avanza.readthedocs.io/en/latest/](https://avanza.readthedocs.io/en/latest/)
